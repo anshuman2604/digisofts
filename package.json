@@ -1,0 +1,13 @@
+{
+  "name": "digisoft-redesign",
+  "version": "1.0.0",
+  "description": "Digisoft Website Redesign",
+  "main": "index.php",
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/input.css -o ./assets/css/main.css --minify",
+    "watch": "npx tailwindcss -i ./src/input.css -o ./assets/css/main.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

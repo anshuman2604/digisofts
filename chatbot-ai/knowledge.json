@@ -1,0 +1,291 @@
+{
+  "company_profile": {
+    "name": "Digisoft Services",
+    "certified_status": "LOADED_FROM_VARIABLES",
+    "experience": "LOADED_FROM_VARIABLES",
+    "location": "LOADED_FROM_VARIABLES",
+    "contact": {
+      "phone": "LOADED_FROM_VARIABLES",
+      "email": "LOADED_FROM_VARIABLES",
+      "whatsapp": "LOADED_FROM_VARIABLES"
+    }
+  },
+  "products": {
+    "tallyprime_silver": {
+      "type": "Single-User Edition",
+      "description": "Designed for a single computer. Ideal for small businesses, retail shops, or individual accountants.",
+      "pricing_plans": {
+        "1_month": "LOADED_FROM_VARIABLES",
+        "3_month": "LOADED_FROM_VARIABLES",
+        "12_month": "LOADED_FROM_VARIABLES",
+        "lifetime_license": "LOADED_FROM_VARIABLES"
+      },
+      "benefits": [
+        "Affordable entry plans for startups",
+        "Free expert assistance and onboarding",
+        "Includes TSS features (e-invoicing, remote reports)",
+        "Option to upgrade to a Lifetime License at any time"
+      ]
+    },
+    "tallyprime_gold": {
+      "type": "Multi-User Edition (LAN)",
+      "description": "Designed for multiple computers on a Local Area Network. Allows simultaneous multi-user database access.",
+      "pricing_plans": {
+        "1_month": "LOADED_FROM_VARIABLES",
+        "3_month": "LOADED_FROM_VARIABLES",
+        "12_month": "LOADED_FROM_VARIABLES",
+        "lifetime_license": "LOADED_FROM_VARIABLES"
+      },
+      "benefits": [
+        "Uncapped multi-user environment over LAN",
+        "Simultaneous data entry with zero read/write bottlenecks",
+        "Free expert setup and onboarding support",
+        "Includes 1-Year TSS on lifetime purchase"
+      ]
+    },
+    "tallyprime_server": {
+      "type": "Enterprise Concurrent Engine",
+      "description": "An enterprise-grade server-class database engine for medium and large corporate accounts running concurrent users.",
+      "pricing": "LOADED_FROM_VARIABLES",
+      "fitment_scenarios": [
+        "10+ Active users posting accounting entries simultaneously",
+        "Need for absolute administrative control, log histories, and concurrency logs",
+        "Real-time backup triggers and branch-to-branch synchronization without downtime"
+      ],
+      "benefits": [
+        "Zero data slowdowns or concurrency lag",
+        "Isolated data operations with enhanced safety layers",
+        "High-performance read/write optimization"
+      ]
+    },
+    "tally_software_services_tss": {
+      "type": "TSS Renewal Subscription",
+      "description": "Annual subscription providing e-invoicing, e-way bills, Razorpay/PayU payment links, bank reconciliation, and major software upgrades.",
+      "pricing_plans": {
+        "1_year_plan": {
+          "silver_single_user": "LOADED_FROM_VARIABLES",
+          "auditor_ca_edition": "LOADED_FROM_VARIABLES",
+          "gold_multi_user": "LOADED_FROM_VARIABLES"
+        },
+        "2_year_plan": {
+          "silver_single_user": "LOADED_FROM_VARIABLES",
+          "auditor_ca_edition": "LOADED_FROM_VARIABLES",
+          "gold_multi_user": "LOADED_FROM_VARIABLES"
+        }
+      },
+      "benefits": [
+        "Free upgrades to all major TallyPrime releases",
+        "Instant connected services (e-invoices, e-way bills, WhatsApp alerts)",
+        "Anytime, anywhere web browser access to financial reports",
+        "Razorpay & PayU payment link generator on invoices",
+        "Auto-reconciliation of bank transactions in seconds",
+        "1 Month FREE validity included on renewals"
+      ]
+    },
+    "tallyprime_on_cloud": {
+      "type": "Remote Virtual Hosting",
+      "description": "Host your TallyPrime or Tally ERP 9 database safely on cloud servers for secure remote access.",
+      "pricing": "Contact for custom configuration and Free Demo setup",
+      "features": [
+        "99.9% Server uptime guarantee",
+        "Fully isolated Virtual Machine (VM) sandboxes for each client (zero crossover)",
+        "Runs on Oracle Cloud Infrastructure (OCI) in the India region for lowest latency",
+        "Fully compatible with Mac, iPad, Linux, Windows, and mobile phone browsers",
+        "CloudApplink secure integration with RDP tunnels and Web SSO access client",
+        "Automated offsite nightly backups and disaster recovery failover"
+      ]
+    },
+    "digicloud_hosting": {
+      "type": "Enterprise Cloud Architecture",
+      "description": "Oracle Cloud powered infrastructure for corporate accounting databases.",
+      "specifications": [
+        "AES-256 database file encryption",
+        "Localized India Region server clusters",
+        "Dedicated resource allocations for high-speed multi-user workflows",
+        "TLS 1.3 encrypted data transfers"
+      ]
+    },
+    "sharepro": {
+      "type": "Backoffice Management System",
+      "description": "Comprehensive backoffice database management system for stockbrokers, commodity brokers, depository participants (DP), PMS, and portfolio managers.",
+      "solutions": {
+        "intraday_and_arbitrage": "Segregates intraday profits, short/long-term capital gains, open F&O positions, and crosses delivery netting automatically.",
+        "pms_and_fund_managers": "SEBI compliance reporting, client allocation management, and load/performance fee calculations with High Water Mark validation.",
+        "personal_wealth": "Consolidated wealth tracking for HNIs across NSE, BSE, currency, and commodities by parsing contract notes (PDF/HTML) from major brokers.",
+        "institutional_brokers": "OTR file generation, custodial confirmations before market close, and shortage clearance under NSDL/CDSL rules."
+      },
+      "cloud_integration": {
+        "features": [
+          "RMS Server Margin Controls: Real-time risk management, margin calculation, and terminal blocks.",
+          "Enterprise APIs: Synchronizes depository operations, banking payouts, and client registers.",
+          "AutoBot Task Scheduler: Automated daily statement dispatches to client emails & WhatsApp logs."
+        ]
+      }
+    }
+  },
+  "key_services": {
+    "tally_implementation": {
+      "title": "TallyPrime Implementation",
+      "description": "Onsite or remote database setup, customized chart of accounts, user access controls, and security configurations.",
+      "url": "/services/tally-prime/implementation.php",
+      "details": "We analyze your business workflows to configure TallyPrime, setting up voucher types, cost centers, and user rights."
+    },
+    "tally_installation": {
+      "title": "TallyPrime Installation & Licensing",
+      "description": "Multi-user LAN setup, server-client deployment, and statutory configurations.",
+      "url": "/services/tally-prime/installation.php",
+      "details": "Licensing setup, server installation, configuration of multi-user access over LAN, and firewall exceptions for remote work."
+    },
+    "tally_expert_training": {
+      "title": "TallyPrime Expert Training",
+      "description": "Custom training programs for accountants, inventory managers, and management.",
+      "url": "/services/tally-prime/training.php",
+      "details": "Personalized training on advanced features, GST return preparation, manufacturing inventory, and balance sheet finalization."
+    },
+    "tally_support_desk": {
+      "title": "TallyPrime Technical Support Desk",
+      "description": "On-demand helpdesk for troubleshooting, data corruption recovery, and statutory queries.",
+      "url": "/services/tally-prime/support.php",
+      "details": "Instant remote assistance, phone support, and email troubleshooting for database mismatches, statutory errors, or print issues."
+    },
+    "tally_amc": {
+      "title": "Annual Maintenance Contracts (AMC)",
+      "description": "Proactive service contracts guaranteeing software uptime, statutory updates, and data health audits.",
+      "url": "/services/tally-prime/amc.php",
+      "details": "Quarterly data health audits, direct access to senior engineers, priority troubleshooting, and operational advice. Custom all-inclusive plans available (includes TSS renewals)."
+    },
+    "tally_data_migration": {
+      "title": "Tally Data Migration",
+      "description": "Migrate database structures from legacy systems (Tally 7.2, 9, ERP 9) to TallyPrime.",
+      "url": "/services/tally-prime/migration.php",
+      "details": "Safe and complete conversion of legacy data without data loss. Restructures cost centers, inventory vouchers, and tax ledgers for full compatibility."
+    },
+    "tally_data_sync": {
+      "title": "Multi-Branch Data Synchronization",
+      "description": "Configure Tally.NET sync for multi-branch environments.",
+      "url": "/services/tally-prime/sync.php",
+      "details": "Real-time master/transaction synchronization between head offices, branch offices, and retail stores with zero manual duplication."
+    },
+    "tally_invoice_customization": {
+      "title": "Invoice and Document Customization",
+      "description": "Design custom tax invoices, POS layouts, vouchers, and reports.",
+      "url": "/services/tally-prime/invoice-customization.php",
+      "details": "Customize invoice printing with company logos, multi-tax details, declaration clauses, bank account details, and barcode generation."
+    },
+    "tally_excel_import": {
+      "title": "Excel to Tally Import Automation",
+      "description": "Import bulk transactions, sales ledgers, and bank statements directly from Excel files.",
+      "url": "/services/tally-prime/excel-import.php",
+      "details": "Eliminate manual data entry errors. Imports bulk invoices, bank transactions, and ledger lists from standard spreadsheets into Tally instantly."
+    },
+    "tally_api_integration": {
+      "title": "Tally API Services & Third-Party Integration",
+      "description": "Connect TallyPrime with e-commerce backends, mobile apps, and custom web portals.",
+      "url": "/services/tally-prime/api-integration.php",
+      "details": "Build REST APIs, XML gateways, or JSON integrations to push/pull live transactions from third-party software, custom CRM/HRM systems, or warehouses."
+    },
+    "tally_erp_integration": {
+      "title": "Tally ERP & Database Integration",
+      "description": "Synchronize database entries between Tally and enterprise ERPs.",
+      "url": "/services/tally-prime/integration.php",
+      "details": "Bi-directional data flows to sync inventory databases, CRM modules, and global financial statements between Tally and custom corporate ERP systems."
+    },
+    "tally_ecommerce_integration": {
+      "title": "E-commerce and Marketplace Integration",
+      "description": "Auto-sync Amazon, Shopify, WooCommerce, and payment gateway reports with Tally.",
+      "url": "/services/tally-prime/ecommerce-integration.php",
+      "details": "Automatically post daily sales statements, commissions, cod reports, and marketplace tax payouts directly into Tally, saving hours of bookkeeping."
+    },
+    "tally_gst_solutions": {
+      "title": "GST Compliance Solutions",
+      "description": "Ensure statutory compliance with GSTR-1, GSTR-3B filing, and automatic GSTIN verification.",
+      "url": "/services/tally-prime/gst-solutions.php",
+      "details": "Configure GST rates, statutory reports, GSTR-2A/2B reconciliations, and direct GST portal filing modules inside TallyPrime."
+    },
+    "tally_business_vertical_solutions": {
+      "title": "Industry-Specific Custom Solutions",
+      "description": "Tailored modules for manufacturing, trading, distribution, and services.",
+      "url": "/services/tally-prime/business-vertical-solutions.php",
+      "details": "Includes bills of materials (BOM), batch tracking, Godown management, cost allocation matrices, and CA auditor panels built for specific verticals."
+    }
+  },
+  "industries_served": {
+    "manufacturing": "Raw materials inventory tracking, Bills of Materials (BOM) management, and stock journal logs.",
+    "retail": "Speed billing POS layouts, barcode compatibility, customer loyalty rules, and discount schemes.",
+    "distribution_wholesale": "Multi-godown operations, batch tracking, stock aging analysis, and bulk invoicing.",
+    "accounting_firms": "Auditor privileges, bank reconciliation automation, and consolidated taxation templates."
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between TallyPrime Silver and TallyPrime Gold?",
+      "a": "TallyPrime Silver is a Single-User edition designed for a single computer. TallyPrime Gold is a Multi-User edition designed for multiple computers on a Local Area Network (LAN) where multiple users can access and work on the data concurrently."
+    },
+    {
+      "q": "What is Tally Software Service (TSS) and is it mandatory to renew it?",
+      "a": "TSS is a subscription-based service providing regular product upgrades (statutory compliance updates, e-invoicing, e-way bills), remote data access, and cloud reports. While your offline license does not expire, renewing TSS annually is highly recommended to stay compliant and access the latest features."
+    },
+    {
+      "q": "How does Tally on Cloud work and is our data secure?",
+      "a": "Tally on Cloud hosts your TallyPrime software and data on a secure virtual machine. You can log in securely using a remote client app or web browser from anywhere. Your data is protected by daily automated backups, end-to-end encryption, multi-factor authentication, and strict firewall configurations."
+    },
+    {
+      "q": "Do we need a specific license variant to use Tally on Cloud?",
+      "a": "Yes, you need a valid TallyPrime Single User (Silver) or Multi User (Gold) license. The cloud hosting setup acts as the virtual environment. Depending on your number of active concurrent remote users, you will pay a per-user subscription fee for the cloud platform."
+    },
+    {
+      "q": "Can TallyPrime be integrated with our e-commerce site or custom ERP?",
+      "a": "Yes, we specialize in custom integrations. TallyPrime features robust XML/JSON API interfaces. We configure automatic sync tools or customize XML handlers to import sales orders, sync inventory, and push client updates from custom portals, WooCommerce, Shopify, or external CRM platforms directly into Tally."
+    },
+    {
+      "q": "What support options do we have if we experience data corruption?",
+      "a": "Contact our Support Desk immediately. Our certified engineers can run diagnostic data rewrites, rebuild indexes, and restore corrupted file structures. We also configure automated daily backups to ensure zero data loss."
+    },
+    {
+      "q": "Can I upgrade from Silver to Gold later?",
+      "a": "Yes, you can upgrade at any time. We handle the license conversion, data migration, and multi-user network setup as part of the upgrade process."
+    },
+    {
+      "q": "Is there a free trial or demo of TallyPrime?",
+      "a": "Yes, Tally Solutions offers a 7-day free trial of TallyPrime. We can also arrange a personalized demo where our team walks you through features relevant to your business."
+    },
+    {
+      "q": "What payment methods do you accept?",
+      "a": "We accept UPI, bank transfers (NEFT/RTGS/IMPS), credit/debit cards, and cheques. All transactions come with a GST invoice."
+    },
+    {
+      "q": "Do you provide onsite support?",
+      "a": "Yes, we provide both remote and onsite support in Noida, Delhi NCR, and nearby regions. For remote clients, we offer TeamViewer/AnyDesk sessions."
+    }
+  ],
+  "sales_qualification": {
+    "discovery_questions": [
+      {"trigger": "new_user", "question": "Are you currently using any accounting software, or is this a fresh setup?"},
+      {"trigger": "tally_interest", "question": "How many users will be working on Tally simultaneously?"},
+      {"trigger": "pricing_inquiry", "question": "Are you looking for a subscription plan or a one-time lifetime license?"},
+      {"trigger": "cloud_interest", "question": "Do your team members need to access Tally from different locations or work remotely?"},
+      {"trigger": "business_type", "question": "What industry is your business in? (Manufacturing, Retail, Trading, Services, etc.)"}
+    ],
+    "objection_handling": {
+      "too_expensive": "Our monthly Silver plan starts at just ₹750/month. The lifetime license pays for itself within 2.5 years compared to subscriptions. We also offer flexible payment options.",
+      "already_using_competitor": "We can help migrate your data seamlessly from Busy, Marg, or other software to TallyPrime with zero data loss. Many of our clients have switched and seen 40% faster operations.",
+      "not_sure_which_plan": "Let me help you decide — if you have 1 person doing accounts, Silver is perfect. If 2 or more people need simultaneous access on different computers, Gold is the way to go.",
+      "need_to_think": "Absolutely, take your time! Meanwhile, I can arrange a free demo or trial so you can explore TallyPrime hands-on before deciding."
+    }
+  },
+  "website_pages": {
+    "home": {"url": "/index.php", "description": "Overview of Digisoft Services, key products, and trust signals"},
+    "about": {"url": "/about-us.php", "description": "Company history, team, certifications, and mission"},
+    "contact": {"url": "/contact.php", "description": "Contact form, phone, email, WhatsApp, and office address"},
+    "faq": {"url": "/faq.php", "description": "Frequently asked questions about TallyPrime, Cloud, and Support"},
+    "updates": {"url": "/updates.php", "description": "Latest TallyPrime version release notes and features"},
+    "tallyprime_noida": {"url": "/products/tallyprime-in-noida.php", "description": "TallyPrime licensing details, features, and partner profile"},
+    "tally_silver": {"url": "/products/tallyprime-silver-in-vaishali.php", "description": "TallyPrime Silver single-user edition details and pricing"},
+    "tally_gold": {"url": "/products/tallyprime-gold-in-indirapuram.php", "description": "TallyPrime Gold multi-user edition details and pricing"},
+    "tally_server": {"url": "/products/tallyprime-server-in-gurugram.php", "description": "TallyPrime Server enterprise edition"},
+    "tss_renewal": {"url": "/products/tss-in-delhi.php", "description": "TSS renewal plans, benefits, and standard updates"},
+    "cloud_hosting": {"url": "/products/digicloud-in-ghaziabad.php", "description": "DigiCloud and Tally on Cloud hosting solutions"},
+    "tally_on_cloud_greater_noida": {"url": "/products/tallyprime-on-cloud-in-greater-noida.php", "description": "TallyPrime secure remote virtualization hosting solutions"},
+    "sharepro": {"url": "/products/sharepro-in-faridabad.php", "description": "SharePro backoffice management for brokers and fund managers"},
+    "support_desk": {"url": "https://helpdesk.digisofts.com/login.php", "description": "Raise a support ticket for technical issues"}
+  }
+}

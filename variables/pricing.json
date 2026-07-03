@@ -1,0 +1,27 @@
+{
+    "silver": {
+        "1_month": "750",
+        "3_month": "2,138",
+        "12_month": "8,100",
+        "lifetime": "22,500"
+    },
+    "gold": {
+        "1_month": "2,250",
+        "3_month": "6,413",
+        "12_month": "24,300",
+        "lifetime": "67,500"
+    },
+    "server": {
+        "lifetime": "2,70,000"
+    },
+    "tss_1year": {
+        "silver": "4,500",
+        "auditor": "6,750",
+        "gold": "13,500"
+    },
+    "tss_2year": {
+        "silver": "8,100",
+        "auditor": "12,150",
+        "gold": "24,300"
+    }
+}

@@ -1,0 +1,30 @@
+# ============================================================
+#  Digisoft — files that must NOT be uploaded to GitHub
+# ============================================================
+
+# ---- Secrets: all API keys + panel password hashes ----
+/variables/secrets.php
+/variables/google_sheet.json
+
+# ---- Private data folder (kept local, never uploaded) ----
+/data/
+
+# ---- Customer leads (personal info: names, phones, emails) ----
+/forms/leads.json
+
+# ---- Security / internal (never publish) ----
+/test_api.php
+/project details and contents/
+
+# ---- Generated caches (rebuilt automatically at runtime) ----
+/variables/reviews.json
+/variables/tally-updates.json
+
+# ---- Dependencies & build artefacts ----
+/node_modules/
+
+# ---- OS / editor / tooling junk ----
+Thumbs.db
+.DS_Store
+*.log
+/.claude/

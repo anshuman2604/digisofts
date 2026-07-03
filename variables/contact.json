@@ -1,0 +1,20 @@
+{
+    "phone": "+91 9953003900",
+    "phone_link": "tel:+919953003900",
+    "email": "connect@digisofts.com",
+    "whatsapp": "919953003900",
+    "address": {
+        "street": "C-712, KLJ Noida One, Sector 62",
+        "locality": "Noida",
+        "postal_code": "201309",
+        "country": "IN",
+        "latitude": 28.613147,
+        "longitude": 77.361955
+    },
+    "socials": {
+        "facebook": "https:\/\/www.facebook.com\/TallyeInvoice",
+        "linkedin": "https:\/\/www.linkedin.com\/company\/digisoftservices\/",
+        "instagram": "https:\/\/www.instagram.com\/digisoft_services\/",
+        "youtube": "https:\/\/www.youtube.com\/@digisoftservices"
+    }
+}
